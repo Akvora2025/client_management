@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local scratch / test outputs
+tsc-out.txt
+tsc-output.txt
+test-invoice.pdf
+.playwright-mcp/
